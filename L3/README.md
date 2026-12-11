@@ -1,6 +1,7 @@
-L3 – Multiple Linear Regression
-This folder contains my classwork and practical implementation of Multiple Linear Regression.
+# L3 – Multiple Linear Regression
 
-Concepts: Multiple Linear Regression, Train-Test Split, Model Training, Model Evaluation, and Model Serialization using Pickle.
+Classwork and practical implementation of Multiple Linear Regression.
 
-Technologies: Python, Pandas, Scikit-learn, Pickle.
+**Concepts:** Multiple Linear Regression, Train-Test Split, Model Training, Model Evaluation, and Pickle.
+
+**Technologies:** Python, Pandas, Scikit-learn.
